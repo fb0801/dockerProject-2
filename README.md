@@ -8,4 +8,9 @@ Learning to build projects in Docker by being another Docker project
 
 ## Resources used:
 
-- 
+- https://hub.docker.com/_/mongo
+
+
+## Lessons learnt:
+
+- Ensure the name is spelt correctly

@@ -10,6 +10,8 @@ Learning to build projects in Docker by being another Docker project
 
 - https://hub.docker.com/_/mongo
 
+- https://www.youtube.com/watch?v=rr9cI4u1_88
+
 
 ## Lessons learnt:
 

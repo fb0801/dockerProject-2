@@ -3,7 +3,7 @@
 Learning to build projects in Docker by being another Docker project
 
 ## Changes made:
-
+ - added mongo basic auth in docker file
 
 
 ## Resources used:
@@ -16,3 +16,5 @@ Learning to build projects in Docker by being another Docker project
 ## Lessons learnt:
 
 - Ensure the name is spelt correctly
+
+- Refer to the documentation if stuck

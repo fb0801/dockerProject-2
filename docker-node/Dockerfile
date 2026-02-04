@@ -1,3 +1,6 @@
 FROM node:slim
 WORKDIR /app
-COPY . dest
+COPY . /app
+RUN npm install
+EXPOSE 3000
+CMD node index.js
